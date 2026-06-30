@@ -1,0 +1,6 @@
+{
+  "appId": "com.quality.easystore",
+  "appName": "EasyStore EV",
+  "webDir": "public",
+  "bundledWebRuntime": false
+}

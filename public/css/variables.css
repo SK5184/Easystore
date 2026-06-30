@@ -1,0 +1,278 @@
+/* ============================================================
+   EasyStore EV — Design System Tokens
+   variables.css  ·  v1.0
+   ============================================================ */
+
+:root {
+  /* --------------------------------------------------------
+     Brand Palette
+     -------------------------------------------------------- */
+  --primary:        #0D9488;
+  --primary-light:  #14B8A6;
+  --primary-dark:   #0F766E;
+  --primary-rgb:    13, 148, 136;
+
+  --accent:         #F59E0B;
+  --accent-light:   #FBBF24;
+  --accent-dark:    #D97706;
+  --accent-rgb:     245, 158, 11;
+
+  --danger:         #EF4444;
+  --danger-light:   #F87171;
+  --danger-dark:    #DC2626;
+  --danger-rgb:     239, 68, 68;
+
+  --warning:        #F97316;
+  --warning-light:  #FB923C;
+  --warning-dark:   #EA580C;
+  --warning-rgb:    249, 115, 22;
+
+  --success:        #22C55E;
+  --success-light:  #4ADE80;
+  --success-dark:   #16A34A;
+  --success-rgb:    34, 197, 94;
+
+  --info:           #3B82F6;
+  --info-light:     #60A5FA;
+  --info-dark:      #2563EB;
+  --info-rgb:       59, 130, 246;
+
+  /* --------------------------------------------------------
+     Dark Theme (default)
+     -------------------------------------------------------- */
+  --bg:             #0F0F1A;
+  --bg-elevated:    #161625;
+  --surface:        #1E1E2E;
+  --surface-hover:  #262640;
+  --surface-glass:  rgba(30, 30, 46, 0.7);
+  --surface-glass-heavy: rgba(30, 30, 46, 0.88);
+
+  --text:           #E2E8F0;
+  --text-secondary: #CBD5E1;
+  --text-muted:     #94A3B8;
+  --text-inverse:   #0F0F1A;
+
+  --border:         rgba(255, 255, 255, 0.08);
+  --border-light:   rgba(255, 255, 255, 0.04);
+  --border-focus:   rgba(13, 148, 136, 0.5);
+
+  --input-bg:       rgba(15, 15, 26, 0.6);
+  --input-border:   rgba(255, 255, 255, 0.1);
+  --input-focus-bg: rgba(15, 15, 26, 0.8);
+
+  --scrollbar-track: rgba(255, 255, 255, 0.02);
+  --scrollbar-thumb: rgba(255, 255, 255, 0.1);
+  --scrollbar-thumb-hover: rgba(255, 255, 255, 0.18);
+
+  --overlay:        rgba(0, 0, 0, 0.6);
+  --overlay-heavy:  rgba(0, 0, 0, 0.8);
+
+  --skeleton-base:  rgba(255, 255, 255, 0.05);
+  --skeleton-shine: rgba(255, 255, 255, 0.08);
+
+  /* --------------------------------------------------------
+     Typography
+     -------------------------------------------------------- */
+  --font-body:      'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-heading:   'Outfit', var(--font-body);
+  --font-mono:      'JetBrains Mono', 'Fira Code', 'Cascadia Code', monospace;
+
+  --fs-xs:   0.6875rem;   /* 11px */
+  --fs-sm:   0.75rem;     /* 12px */
+  --fs-base: 0.875rem;    /* 14px */
+  --fs-md:   1rem;        /* 16px */
+  --fs-lg:   1.125rem;    /* 18px */
+  --fs-xl:   1.25rem;     /* 20px */
+  --fs-2xl:  1.5rem;      /* 24px */
+  --fs-3xl:  1.875rem;    /* 30px */
+  --fs-4xl:  2.25rem;     /* 36px */
+  --fs-5xl:  3rem;        /* 48px */
+
+  --fw-normal:   400;
+  --fw-medium:   500;
+  --fw-semibold: 600;
+  --fw-bold:     700;
+  --fw-black:    900;
+
+  --lh-tight:  1.2;
+  --lh-normal: 1.5;
+  --lh-loose:  1.75;
+
+  --ls-tight:  -0.02em;
+  --ls-normal:  0;
+  --ls-wide:    0.04em;
+  --ls-wider:   0.08em;
+
+  /* --------------------------------------------------------
+     Spacing Scale (4px base)
+     -------------------------------------------------------- */
+  --sp-0:   0;
+  --sp-1:   0.25rem;   /*  4px */
+  --sp-2:   0.5rem;    /*  8px */
+  --sp-3:   0.75rem;   /* 12px */
+  --sp-4:   1rem;      /* 16px */
+  --sp-5:   1.25rem;   /* 20px */
+  --sp-6:   1.5rem;    /* 24px */
+  --sp-8:   2rem;      /* 32px */
+  --sp-10:  2.5rem;    /* 40px */
+  --sp-12:  3rem;      /* 48px */
+  --sp-16:  4rem;      /* 64px */
+  --sp-20:  5rem;      /* 80px */
+  --sp-24:  6rem;      /* 96px */
+
+  /* --------------------------------------------------------
+     Border Radius
+     -------------------------------------------------------- */
+  --radius-xs:    4px;
+  --radius-sm:    6px;
+  --radius-md:    8px;
+  --radius-lg:    12px;
+  --radius-xl:    16px;
+  --radius-2xl:   20px;
+  --radius-3xl:   24px;
+  --radius-full:  9999px;
+
+  /* --------------------------------------------------------
+     Shadows
+     -------------------------------------------------------- */
+  --shadow-xs:    0 1px 2px rgba(0, 0, 0, 0.2);
+  --shadow-sm:    0 2px 4px rgba(0, 0, 0, 0.2),
+                  0 1px 2px rgba(0, 0, 0, 0.15);
+  --shadow-md:    0 4px 12px rgba(0, 0, 0, 0.25),
+                  0 2px 4px rgba(0, 0, 0, 0.15);
+  --shadow-lg:    0 8px 24px rgba(0, 0, 0, 0.3),
+                  0 4px 8px rgba(0, 0, 0, 0.2);
+  --shadow-xl:    0 16px 48px rgba(0, 0, 0, 0.35),
+                  0 8px 16px rgba(0, 0, 0, 0.25);
+  --shadow-2xl:   0 24px 64px rgba(0, 0, 0, 0.4),
+                  0 12px 24px rgba(0, 0, 0, 0.3);
+
+  --shadow-glow-primary: 0 0 20px rgba(var(--primary-rgb), 0.25),
+                         0 0 40px rgba(var(--primary-rgb), 0.1);
+  --shadow-glow-accent:  0 0 20px rgba(var(--accent-rgb), 0.25),
+                         0 0 40px rgba(var(--accent-rgb), 0.1);
+  --shadow-glow-danger:  0 0 20px rgba(var(--danger-rgb), 0.25),
+                         0 0 40px rgba(var(--danger-rgb), 0.1);
+  --shadow-inner:        inset 0 2px 4px rgba(0, 0, 0, 0.2);
+
+  /* --------------------------------------------------------
+     Z-Index Scale
+     -------------------------------------------------------- */
+  --z-below:    -1;
+  --z-base:      0;
+  --z-raised:    1;
+  --z-dropdown:  100;
+  --z-sticky:    200;
+  --z-sidebar:   300;
+  --z-overlay:   400;
+  --z-modal:     500;
+  --z-toast:     600;
+  --z-tooltip:   700;
+  --z-scanner:   800;
+  --z-splash:    900;
+  --z-max:       9999;
+
+  /* --------------------------------------------------------
+     Transitions
+     -------------------------------------------------------- */
+  --ease-out:        cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-out:     cubic-bezier(0.4, 0, 0.2, 1);
+  --ease-bounce:     cubic-bezier(0.34, 1.56, 0.64, 1);
+  --ease-spring:     cubic-bezier(0.22, 1.36, 0.36, 1);
+
+  --duration-fast:   120ms;
+  --duration-base:   200ms;
+  --duration-medium: 300ms;
+  --duration-slow:   500ms;
+  --duration-slower: 700ms;
+
+  --transition-fast:   all var(--duration-fast)   var(--ease-out);
+  --transition-base:   all var(--duration-base)   var(--ease-out);
+  --transition-medium: all var(--duration-medium)  var(--ease-out);
+  --transition-slow:   all var(--duration-slow)    var(--ease-out);
+
+  /* --------------------------------------------------------
+     Layout
+     -------------------------------------------------------- */
+  --sidebar-width:       260px;
+  --sidebar-collapsed:   72px;
+  --topbar-height:       56px;
+  --bottom-nav-height:   64px;
+  --container-max:       1280px;
+
+  /* --------------------------------------------------------
+     Glassmorphism
+     -------------------------------------------------------- */
+  --glass-blur:    16px;
+  --glass-blur-heavy: 24px;
+  --glass-border:  1px solid var(--border);
+  --glass-shine:   inset 0 1px 0 rgba(255, 255, 255, 0.05);
+
+  /* --------------------------------------------------------
+     Gradients
+     -------------------------------------------------------- */
+  --gradient-primary:   linear-gradient(135deg, var(--primary) 0%, var(--primary-light) 100%);
+  --gradient-accent:    linear-gradient(135deg, var(--accent-dark) 0%, var(--accent-light) 100%);
+  --gradient-danger:    linear-gradient(135deg, var(--danger) 0%, var(--danger-light) 100%);
+  --gradient-success:   linear-gradient(135deg, var(--success-dark) 0%, var(--success-light) 100%);
+  --gradient-surface:   linear-gradient(135deg, var(--surface) 0%, var(--bg-elevated) 100%);
+  --gradient-splash:    linear-gradient(135deg,
+                          #0F0F1A 0%,
+                          #0D9488 25%,
+                          #0F766E 50%,
+                          #14B8A6 75%,
+                          #0F0F1A 100%);
+}
+
+/* ==========================================================
+   Light Theme
+   ========================================================== */
+[data-theme='light'] {
+  --bg:             #F1F5F9;
+  --bg-elevated:    #E8EDF2;
+  --surface:        #FFFFFF;
+  --surface-hover:  #F8FAFC;
+  --surface-glass:  rgba(255, 255, 255, 0.8);
+  --surface-glass-heavy: rgba(255, 255, 255, 0.92);
+
+  --text:           #1E293B;
+  --text-secondary: #334155;
+  --text-muted:     #64748B;
+  --text-inverse:   #F1F5F9;
+
+  --border:         rgba(0, 0, 0, 0.08);
+  --border-light:   rgba(0, 0, 0, 0.04);
+  --border-focus:   rgba(13, 148, 136, 0.4);
+
+  --input-bg:       rgba(241, 245, 249, 0.8);
+  --input-border:   rgba(0, 0, 0, 0.12);
+  --input-focus-bg: #FFFFFF;
+
+  --scrollbar-track: rgba(0, 0, 0, 0.02);
+  --scrollbar-thumb: rgba(0, 0, 0, 0.12);
+  --scrollbar-thumb-hover: rgba(0, 0, 0, 0.2);
+
+  --overlay:        rgba(0, 0, 0, 0.4);
+  --overlay-heavy:  rgba(0, 0, 0, 0.6);
+
+  --skeleton-base:  rgba(0, 0, 0, 0.06);
+  --skeleton-shine: rgba(0, 0, 0, 0.1);
+
+  --shadow-xs:    0 1px 2px rgba(0, 0, 0, 0.06);
+  --shadow-sm:    0 2px 4px rgba(0, 0, 0, 0.06),
+                  0 1px 2px rgba(0, 0, 0, 0.04);
+  --shadow-md:    0 4px 12px rgba(0, 0, 0, 0.08),
+                  0 2px 4px rgba(0, 0, 0, 0.04);
+  --shadow-lg:    0 8px 24px rgba(0, 0, 0, 0.1),
+                  0 4px 8px rgba(0, 0, 0, 0.06);
+  --shadow-xl:    0 16px 48px rgba(0, 0, 0, 0.12),
+                  0 8px 16px rgba(0, 0, 0, 0.08);
+  --shadow-2xl:   0 24px 64px rgba(0, 0, 0, 0.15),
+                  0 12px 24px rgba(0, 0, 0, 0.1);
+
+  --shadow-inner: inset 0 2px 4px rgba(0, 0, 0, 0.04);
+
+  --glass-shine:  inset 0 1px 0 rgba(255, 255, 255, 0.6);
+
+  --gradient-surface: linear-gradient(135deg, var(--surface) 0%, var(--bg) 100%);
+}

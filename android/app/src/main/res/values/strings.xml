@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">EasyStore EV</string>
+    <string name="title_activity_main">EasyStore EV</string>
+    <string name="package_name">com.quality.easystore</string>
+    <string name="custom_url_scheme">com.quality.easystore</string>
+</resources>
